@@ -4,11 +4,12 @@ Documentação backend
 
 Área com todas as APIS disponíveis  
 
-### Consumindo dados
+### Dados de Consumo
 
-|Url |Objetivo |
-|----|---------|
-|http://taok.com.br/taok/start/:anomesinicial/:anomesfinal| Obter valores dos órgãos no período|
+* URL
+> http://taok.com.br/taok/consumidor/:anomesinicial/:anomesfinal
+
+Api retorna 10 órgão que mais consumiram no período passado como parâmetro
 
 Exemplo:
 > GET: http://taok.com.br/taok/start/201901/201902
