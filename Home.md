@@ -4,7 +4,7 @@ Documentação backend
 
 Área com todas as APIS disponíveis  
 
-### Órgão que mais Consomem
+### Órgãos que mais Consomem x Economizam
 
 * URL
 > http://taok.com.br/taok/inicial/:anomesinicial/:anomesfinal
@@ -31,3 +31,5 @@ API retorna 10 órgão que mais consumiram e os 10 que mais economizaram no per�
 ```
 
 ## Carga de dados
+
+Todo dia 01 de cada mês, sistema faz consultas nas API das prefeituras
