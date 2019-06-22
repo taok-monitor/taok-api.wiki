@@ -1,9 +1,15 @@
 Documentação backend
 
-![](https://drive.google.com/file/d/1jlmqb80f5WlqAbCIy2vFZggPvw-EIGms/view?usp=drivesdk)
 ## TaOk. Monitor
 
-Área com todas as APIS disponíveis  
+Documentação simples informando como a api obtém e trata os dados obtidos no portal da transparência da prefeitura de [Fortaleza/CE.]()
+
+### Arquitetura
+Nessa sessão vamos mostrar nossa arquitetura de componentes.
+
+* obtém dados da api
+* Normaliza dados
+* Persiste na base
 
 ### Consumos
 
