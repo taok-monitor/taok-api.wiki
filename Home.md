@@ -1,17 +1,17 @@
 Documentação backend
 
-## TaOk. Monitor
+# TaOk. Monitor
 
 Documentação simples informando como a api obtém e trata os dados obtidos no portal da transparência da prefeitura de [Fortaleza/CE.]()
 
-### Arquitetura
+## Arquitetura
 Nessa sessão vamos mostrar nossa arquitetura de componentes.
 
 * obtém dados da api
 * Normaliza dados
 * Persiste na base
 
-**Normalizando dados**
+### Normalizando dados
 
 Plataforma desenhada para importar dados de várias api de vários municípios, foi definido uma estrutura básica de dados para que qualquer api possa entregar os dados necessários.
 
@@ -30,7 +30,7 @@ Plataforma desenhada para importar dados de várias api de vários municípios, 
 
 Normalmente será o número do empenho que deu origem ao pagamento.
 
-### Consumos
+## Consumos
 
 * URL
 > http://taok.com.br/taok/inicial/:anomesinicial/:anomesfinal
@@ -56,6 +56,6 @@ API retorna 10 órgão que mais consumiram e os 10 que mais economizaram no per�
 ]
 ```
 
-## Carga de dados
+# Carga de dados
 
 Todo dia 01 de cada mês, sistema faz consultas nas API das prefeituras
