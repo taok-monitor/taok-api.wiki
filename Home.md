@@ -11,6 +11,9 @@ Nessa sessão vamos mostrar nossa arquitetura de componentes.
 * Normaliza dados
 * Persiste na base
 
+*Normalizando dados*
+Plataforma desenhada para importar dados de várias api de vários municípios, foi definido uma estrutura básica de dados para que qualquer api possa entregar os dados necessários.
+
 ### Consumos
 
 * URL
