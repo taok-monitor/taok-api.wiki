@@ -26,8 +26,9 @@ Plataforma desenhada para importar dados de várias api de vários municípios, 
   * nome do favorecido 
   * data da importação 
 
+*Identificador*
 
-
+Normalmente será o número do empenho que deu origem ao pagamento.
 
 ### Consumos
 
