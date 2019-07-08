@@ -15,6 +15,20 @@ Nessa sessão vamos mostrar nossa arquitetura de componentes.
 
 Plataforma desenhada para importar dados de várias api de vários municípios, foi definido uma estrutura básica de dados para que qualquer api possa entregar os dados necessários.
 
+* lancamento
+  * id
+  * município
+  * identificador
+  * órgão 
+  * data lançamento 
+  * valor
+  * cnpj favorecido
+  * nome do favorecido 
+  * data da importação 
+
+
+
+
 ### Consumos
 
 * URL
